@@ -42,7 +42,16 @@
         <h2>educação digital</h2>
         <p class="autor"> Por: luara vitoria</p>
         <p>este site e lindo</p>
+        <button>🌺<span>0</span></button>
         </div>
     </main>
 </body>
+<script>
+    const botao = document.querySelector("button");
+    botao.addEventListener("click" , botaoClicado);
+    function botaoClicado () {
+        let texto = botao.querySelector("span");
+        texto.textContent++;
+    }
+</script>
 </html>
